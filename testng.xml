@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="E-Commerce UI Automation Suite" verbose="1">
+    <test name="Smoke and Regression Tests">
+        <classes>
+            <class name="com.tarim.tests.HomePageTest"/>
+            <class name="com.tarim.tests.ProductTest"/>
+            <class name="com.tarim.tests.CartTest"/>
+            <class name="com.tarim.tests.LoginTest"/>
+        </classes>
+    </test>
+</suite>

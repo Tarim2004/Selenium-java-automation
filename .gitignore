@@ -1,0 +1,9 @@
+target/
+test-output/
+.surefire-reports/
+*.log
+.classpath
+.project
+.settings/
+.idea/
+*.iml
